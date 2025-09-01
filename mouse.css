@@ -1,0 +1,10 @@
+div{
+    width:100px;
+    height:100px;
+    background-color:pink;
+    transition:2s transform linear;
+
+}
+body{
+    height:100vh;
+}
